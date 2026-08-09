@@ -1,0 +1,47 @@
+flipletters v1
+// Station Board — 8×34 board. Edit, then Apply.
+
+name: demo-train
+board: trainboard 8x34
+output: 1920x1080 30fps
+title: DEPARTURES
+accent: #ffb63d
+sound: solari volume 0.8
+speed: 1x
+seed: 42
+
+--- slide 1
+hold: 12s
+flip: cascadeRows 11/s jitter 0.2 stagger 0.4
+| TIME  DESTINATION     STATUS  TRK
+|
+| 10:25 LOS ANGELES     ON TIME  B4
+| 10:41 TOKYO HANEDA    BOARDING C2
+| 11:03 ZURICH          ON TIME  19
+| 11:17 BERLIN          10M LATE 07
+| 11:36 BOLOGNA         ON TIME  22
+| 11:58 REYKJAVIK       ON TIME  A1
+
+--- slide 2
+hold: 12s
+flip: randomDissolve 12/s jitter 0.3 stagger 0.25
+| TIME  DESTINATION     STATUS  TRK
+|
+| 12:05 LISBON          ON TIME  C6
+| 12:22 SEOUL INCHEON   BOARDING A3
+| 12:47 MEXICO CITY     ON TIME  11
+| 13:02 HELSINKI        20M LATE 04
+| 13:19 MARRAKESH       ON TIME  17
+| 13:40 MONTREAL        ON TIME  B2
+
+--- slide 3
+hold: 12s
+flip: sweepColumns 11/s jitter 0.2 stagger 0.12
+| TIME  DESTINATION     STATUS  TRK
+|
+| 10:25 LOS ANGELES     ON TIME  B4
+| 10:41 TOKYO HANEDA    BOARDING C2
+| 11:03 ZURICH          ON TIME  19
+| 11:17 BERLIN          10M LATE 07
+| 11:36 BOLOGNA         ON TIME  22
+| 11:58 REYKJAVIK       ON TIME  A1

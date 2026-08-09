@@ -1,0 +1,30 @@
+flipletters v1
+// Minimal — 3×14 board. Edit, then Apply.
+
+name: demo-minimal
+board: minimal 3x14
+output: 1920x1080 30fps
+sound: thock volume 0.85
+speed: 1x
+seed: 11
+
+--- slide 1
+hold: 4s
+flip: sweepColumns 12/s jitter 0.15 stagger 0.15
+|
+|   FLIPLETTERS
+|
+
+--- slide 2
+hold: 5s
+flip: cascadeRows 10/s jitter 0.2 stagger 0.35
+|    EVERY
+|    MOMENT
+|    COUNTS
+
+--- slide 3
+hold: 5s
+flip: randomDissolve 8/s jitter 0.35 stagger 0.3
+|
+|   STAY AWHILE
+|
