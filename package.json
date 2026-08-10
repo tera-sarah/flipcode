@@ -1,8 +1,15 @@
 {
   "name": "@flipletters/flipcode",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Parser and serializer for flipcode — the FlipLetters split-flap board language. Zero dependencies.",
-  "keywords": ["flipletters", "flipcode", "split-flap", "flip-dot", "parser", "dsl"],
+  "keywords": [
+    "flipletters",
+    "flipcode",
+    "split-flap",
+    "flip-dot",
+    "parser",
+    "dsl"
+  ],
   "homepage": "https://flipletters.com/docs",
   "repository": {
     "type": "git",
@@ -10,7 +17,11 @@
   },
   "bugs": "https://github.com/tera-sarah/flipcode/issues",
   "license": "MIT",
-  "author": "FlipLetters",
+  "author": {
+    "name": "FlipLetters",
+    "email": "dev@flipletters.com",
+    "url": "https://flipletters.com"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -20,7 +31,12 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist", "src", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "node --experimental-strip-types test/spec.test.ts",
