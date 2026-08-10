@@ -35,7 +35,10 @@
     "dist",
     "src",
     "README.md",
-    "LICENSE"
+    "HOWTO.md",
+    "SPEC.md",
+    "LICENSE",
+    "examples"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
